@@ -1,4 +1,4 @@
-# Cypress Automation Framework
+# Cypress JS Blueprint
 
 ![Cypress CI](https://github.com/chowdhury-nahid/cypress-automation-framework/actions/workflows/cypress-ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
