@@ -25,7 +25,7 @@ module.exports = defineConfig({
     reporterOptions: {
       reportDir: 'cypress/reports', // Directory for reports
       overwrite: true,            // Do not overwrite existing reports
-      html: false,                 // Do not generate HTML directly
+      html: true,                 // Generate HTML directly
       json: true                   // Generate JSON reports
     },
     
