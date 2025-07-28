@@ -1,6 +1,6 @@
 # Cypress JS Blueprint
 
-![Cypress CI](https://github.com/chowdhury-nahid/cypress-automation-framework/actions/workflows/cypress-ci.yml/badge.svg)
+![Cypress CI](https://github.com/chowdhury-nahid/modern-cypress-setup/actions/workflows/cypress-ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 This repository contains an end-to-end (E2E) test automation framework built using [Cypress](https://www.cypress.io/). The framework is designed to test web applications efficiently and includes features like reusable page objects, facades, and detailed test reports.
@@ -56,8 +56,8 @@ Before you begin, ensure you have the following installed:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/chowdhury-nahid/cypress-automation-framework.git
-   cd cypress-automation-framework
+   git clone https://github.com/chowdhury-nahid/modern-cypress-setup.git
+   cd modern-cypress-setup
    ```
 
 2. Install dependencies:
@@ -118,7 +118,7 @@ This project includes a GitHub Actions workflow for continuous integration:
 ## Project Structure
 
 ```plaintext
-cypress-automation-framework/
+modern-cypress-setup/
 ├── cypress/
 │   ├── e2e/                     # Test files
 │   ├── support/
